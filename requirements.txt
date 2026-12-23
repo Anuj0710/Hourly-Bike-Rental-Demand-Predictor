@@ -1,0 +1,6 @@
+pandas
+numpy
+scikit-learn
+mlflow>=3
+joblib
+matplotlib
