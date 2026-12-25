@@ -1,0 +1,30 @@
+{
+  "features": [
+    "season",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed"
+  ],
+  "params": {
+    "learning_rate": 0.1,
+    "max_leaf_nodes": 31,
+    "max_iter": 300,
+    "loss": "poisson",
+    "random_state": 42
+  },
+  "valid": {
+    "mae": 31.962168909600802,
+    "rmse": 51.88299938911955
+  },
+  "baseline": {
+    "mae": 41.37282096637559,
+    "rmse": 64.94341186274866
+  }
+}

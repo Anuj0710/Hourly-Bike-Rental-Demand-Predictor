@@ -1,0 +1,7 @@
+**
+!requirements-api.txt
+!app
+!app/**
+!models
+!models/**
+**/__pycache__

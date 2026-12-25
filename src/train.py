@@ -18,7 +18,7 @@ def score(y, pred):
             "rmse":root_mean_squared_error(y,pred)}
 
 def main():
-    train, valid = split(load)
+    train, valid = split(load())
     mlflow.set_tracking_uri("sqlite:///mlflow.db")
     mlflow.set_experiment("bike_demand")
 
@@ -52,8 +52,8 @@ def main():
     joblib.dump(best[0], "models/models.joblib")
     info = {"features": FEATURES, "params": best[2],
             "valid": best[1], "baseline":baseline}
-    Path("models/metadata.json").write_text(json.dumps(info,idnent=2))
-    Path("Saved best model:",best[1])
+    Path("models/metadata.json").write_text(json.dumps(info, indent=2))
+    print("Saved best model:", best[1])
 
 
 if __name__ == "__main__":

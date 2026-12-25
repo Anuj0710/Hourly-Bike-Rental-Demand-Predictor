@@ -4,3 +4,8 @@ scikit-learn
 mlflow>=3
 joblib
 matplotlib
+
+fastapi
+uvicorn
+pytest
+httpx2
