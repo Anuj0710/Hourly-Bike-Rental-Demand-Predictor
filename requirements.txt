@@ -8,5 +8,5 @@ scikit-learn
 joblib
 httpx2
 sqlalchemy 
-psycopg2-binary
+psycopg[binary]>=3.2
 pytest
