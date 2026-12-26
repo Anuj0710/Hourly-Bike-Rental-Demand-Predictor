@@ -1,11 +1,10 @@
+mlflow>=3
+matplotlib
+fastapi
+uvicorn
 pandas
 numpy
 scikit-learn
-mlflow>=3
 joblib
-matplotlib
-
-fastapi
-uvicorn
-pytest
 httpx2
+sqlalchemy psycopg2-binary
