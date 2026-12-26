@@ -7,4 +7,5 @@ numpy
 scikit-learn
 joblib
 httpx2
-sqlalchemy psycopg2-binary
+sqlalchemy 
+psycopg2-binary
