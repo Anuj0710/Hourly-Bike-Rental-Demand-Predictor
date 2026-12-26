@@ -1,7 +1,9 @@
 **
-!requirements-api.txt
+!requirements.txt
+!Dockerfile
 !app
 !app/**
 !models
 !models/**
-**/__pycache__
+**/__pycache__/
+**/*.pyc
